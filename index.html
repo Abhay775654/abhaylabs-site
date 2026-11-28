@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AbhayLabs — Build. Learn. Ship.</title>
+  <meta name="description" content="AbhayLabs — simple ideas, useful tools, and experiments built with care.">
+  <style>
+    :root { color-scheme: dark; --bg:#090d18; --panel:#11182a; --text:#f4f7ff; --muted:#a8b3cc; --accent:#67e8f9; }
+    * { box-sizing:border-box; }
+    body { margin:0; min-height:100vh; font-family:Inter,system-ui,-apple-system,Segoe UI,sans-serif; color:var(--text); background:radial-gradient(circle at 85% 10%,#193858 0,transparent 36%),var(--bg); }
+    main { width:min(1060px,92%); margin:auto; }
+    nav { display:flex; justify-content:space-between; align-items:center; padding:24px 0; }
+    .logo { font-weight:800; letter-spacing:.5px; } .logo span { color:var(--accent); }
+    .tag { color:var(--muted); font-size:.9rem; }
+    .hero { padding:clamp(70px,14vw,150px) 0 110px; max-width:760px; }
+    h1 { font-size:clamp(2.7rem,8vw,6.2rem); line-height:.98; margin:0 0 24px; letter-spacing:-.06em; }
+    h1 em { color:var(--accent); font-style:normal; } p { color:var(--muted); font-size:1.1rem; line-height:1.7; max-width:620px; }
+    .buttons { display:flex; flex-wrap:wrap; gap:12px; margin-top:30px; }
+    a { text-decoration:none; } .button { display:inline-block; padding:13px 18px; border-radius:12px; font-weight:700; }
+    .primary { background:var(--accent); color:#071018; } .secondary { border:1px solid #34415e; color:var(--text); }
+    .cards { display:grid; grid-template-columns:repeat(auto-fit,minmax(210px,1fr)); gap:16px; padding-bottom:70px; }
+    .card { background:rgba(17,24,42,.8); border:1px solid #22304b; border-radius:18px; padding:22px; }
+    .card h2 { font-size:1.05rem; margin:0 0 8px; } .card p { font-size:.95rem; margin:0; }
+    footer { border-top:1px solid #1d2940; padding:22px 0 30px; color:var(--muted); font-size:.9rem; }
+  </style>
+</head>
+<body>
+  <main>
+    <nav><div class="logo">Abhay<span>Labs</span></div><div class="tag">Ideas → useful things</div></nav>
+    <section class="hero">
+      <h1>Build small.<br><em>Think big.</em></h1>
+      <p>Welcome to AbhayLabs — a home for experiments, tools, and projects made with curiosity, consistency, and a little bit of code.</p>
+      <div class="buttons"><a class="button primary" href="mailto:hello@abhaylabs.online">Say hello</a><a class="button secondary" href="#about">Explore</a></div>
+    </section>
+    <section id="about" class="cards">
+      <article class="card"><h2>Learning</h2><p>Turning questions into working projects, one step at a time.</p></article>
+      <article class="card"><h2>Building</h2><p>Simple, fast, mobile-friendly experiences that people can use.</p></article>
+      <article class="card"><h2>Sharing</h2><p>Documenting the journey so useful ideas can travel further.</p></article>
+    </section>
+    <footer>© 2026 AbhayLabs · abhaylabs.online</footer>
+  </main>
+</body>
+</html>
